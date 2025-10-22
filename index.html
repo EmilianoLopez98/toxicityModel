@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>*{padding: 0; margin: 0}</style>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/toxicity"></script>
+</head>
+<body style="background-color: #000">
+    <section id="mC"
+    style="display: flex; flex-direction: column; width: 100%; padding: 5px; box-sizing: border-box; align-items: center;">
+        <section
+        id="inBtn"
+        style="width: 100%; display: flex; flex-direction: column">
+            <input id="uI"
+            type="text"
+            placeholder="Agregue su insulto o halago aquí"
+            style="width: 100%; min-height: 50px; border: none; text-align: center"
+            autocomplete="off">
+            <button id="submit"
+            style="width: 100%; min-height: 50px; border: none">Comprobar</button>
+        </section>
+        <section
+        style="display: flex; flex-direction: column; align-items: center; justify-content: center;width: 100%">
+        <table
+        id="sII"
+        style="color: white; min-width: 80%; margin-top: 50px">
+            <tr>
+                <th style="border-bottom: 1px solid #FFF; width: 400px">User input</th>
+                <th style="border-bottom: 1px solid #FFF">Identity attack</th>
+                <th style="border-bottom: 1px solid #FFF">Insult</th>
+                <th style="border-bottom: 1px solid #FFF">Obscene</th>
+                <th style="border-bottom: 1px solid #FFF">Severe toxicity</th>
+                <th style="border-bottom: 1px solid #FFF">Sexual explicit</th>
+                <th style="border-bottom: 1px solid #FFF">Threat</th>
+                <th style="border-bottom: 1px solid #FFF">Toxicity</th>
+            </tr>
+        </table>
+        </section>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
